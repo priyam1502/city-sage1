@@ -1,0 +1,15 @@
+{
+  "name": "citysage",
+  "private": true,
+  "version": "0.0.1",
+  "workspaces": [],
+  "scripts": {
+    "dev:frontend": "npm --prefix citysage-frontend run dev",
+    "dev:backend": "npm --prefix citysage-backend run start",
+    "dev": "concurrently -k \"npm:dev:backend\" \"npm:dev:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
+
